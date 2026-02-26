@@ -1,0 +1,214 @@
+[debug] [2026-02-26T04:55:12.434Z] ----------------------------------------------------------------------
+[debug] [2026-02-26T04:55:12.441Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\shock\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js emulators:start
+[debug] [2026-02-26T04:55:12.441Z] CLI Version:   15.8.0
+[debug] [2026-02-26T04:55:12.441Z] Platform:      win32
+[debug] [2026-02-26T04:55:12.441Z] Node Version:  v24.14.0
+[debug] [2026-02-26T04:55:12.441Z] Time:          Thu Feb 26 2026 10:25:12 GMT+0530 (India Standard Time)
+[debug] [2026-02-26T04:55:12.441Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-02-26T04:55:13.940Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-26T04:55:13.940Z] > authorizing via signed-in user (pavankalyan08592@gmail.com)
+[debug] [2026-02-26T04:55:14.304Z] java version "25.0.2" 2026-01-20 LTS
+
+[debug] [2026-02-26T04:55:14.305Z] Java(TM) SE Runtime Environment (build 25.0.2+10-LTS-69)
+Java HotSpot(TM) 64-Bit Server VM (build 25.0.2+10-LTS-69, mixed mode, sharing)
+
+[debug] [2026-02-26T04:55:14.340Z] Parsed Java major version: 25
+[info] i  emulators: Starting emulators: functions, firestore, extensions {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: functions, firestore, extensions"}}
+[debug] [2026-02-26T04:55:14.343Z] Checked if tokens are valid: false, expires at: 1772082303314
+[debug] [2026-02-26T04:55:14.343Z] Checked if tokens are valid: false, expires at: 1772082303314
+[debug] [2026-02-26T04:55:14.343Z] > refreshing access token with scopes: []
+[debug] [2026-02-26T04:55:14.346Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-02-26T04:55:14.346Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-02-26T04:55:15.351Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-02-26T04:55:15.351Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-02-26T04:55:15.367Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/studio-528831181-d10e4 [none]
+[debug] [2026-02-26T04:55:17.272Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/studio-528831181-d10e4 200
+[debug] [2026-02-26T04:55:17.272Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/studio-528831181-d10e4 {"projectNumber":"946902355702","projectId":"studio-528831181-d10e4","lifecycleState":"ACTIVE","name":"Firebase app","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2026-02-24T10:20:10.826853Z"}
+[debug] [2026-02-26T04:55:17.296Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-02-26T04:55:17.296Z] [firestore] Firestore Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-02-26T04:55:17.296Z] [firestore.websocket] websocket server for firestore only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-02-26T04:55:17.296Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"firestore":[{"address":"127.0.0.1","family":"IPv4","port":8080}],"firestore.websocket":[{"address":"127.0.0.1","family":"IPv4","port":9150}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2026-02-26T04:55:17.305Z] Write emulator hub locator at C:\Users\shock\AppData\Local\Temp\hub-studio-528831181-d10e4.json
+[debug] [2026-02-26T04:55:17.318Z] [Extensions] Started Extensions emulator, this is a noop.
+[debug] [2026-02-26T04:55:17.328Z] [functions] Functions Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-02-26T04:55:17.328Z] [eventarc] Eventarc Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-02-26T04:55:17.328Z] [tasks] Cloud Tasks Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-02-26T04:55:17.328Z] late-assigned ports for functions and eventarc emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"firestore":[{"address":"127.0.0.1","family":"IPv4","port":8080}],"firestore.websocket":[{"address":"127.0.0.1","family":"IPv4","port":9150}],"functions":[{"address":"127.0.0.1","family":"IPv4","port":5001}],"eventarc":[{"address":"127.0.0.1","family":"IPv4","port":9299}],"tasks":[{"address":"127.0.0.1","family":"IPv4","port":9499}]},"metadata":{"message":"late-assigned ports for functions and eventarc emulators"}}
+[warn] !  functions: The following emulators are not running, calls to these services from the Functions emulator will affect production: apphosting, auth, database, hosting, pubsub, storage, dataconnect {"metadata":{"emulator":{"name":"functions"},"message":"The following emulators are not running, calls to these services from the Functions emulator will affect production: \u001b[1mapphosting, auth, database, hosting, pubsub, storage, dataconnect\u001b[22m"}}
+[debug] [2026-02-26T04:55:17.606Z] defaultcredentials: writing to file C:\Users\shock\AppData\Roaming\firebase\pavankalyan08592_gmail_com_application_default_credentials.json
+[debug] [2026-02-26T04:55:17.611Z] Setting GAC to C:\Users\shock\AppData\Roaming\firebase\pavankalyan08592_gmail_com_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to C:\\Users\\shock\\AppData\\Roaming\\firebase\\pavankalyan08592_gmail_com_application_default_credentials.json"}}
+[debug] [2026-02-26T04:55:17.612Z] Checked if tokens are valid: true, expires at: 1772085314351
+[debug] [2026-02-26T04:55:17.612Z] Checked if tokens are valid: true, expires at: 1772085314351
+[debug] [2026-02-26T04:55:17.613Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/studio-528831181-d10e4/adminSdkConfig [none]
+[debug] [2026-02-26T04:55:19.216Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/studio-528831181-d10e4/adminSdkConfig 200
+[debug] [2026-02-26T04:55:19.217Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/studio-528831181-d10e4/adminSdkConfig {"projectId":"studio-528831181-d10e4","storageBucket":"studio-528831181-d10e4.firebasestorage.app"}
+[debug] [2026-02-26T04:55:19.249Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"firestore"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2026-02-26T04:55:19.249Z] Ignoring unsupported arg: single_project_mode_error {"metadata":{"emulator":{"name":"firestore"},"message":"Ignoring unsupported arg: single_project_mode_error"}}
+[debug] [2026-02-26T04:55:19.249Z] Starting Firestore Emulator with command {"binary":"java","args":["-Dgoogle.cloud_firestore.debug_log_level=FINE","-Duser.language=en","-jar","C:\\Users\\shock\\.cache\\firebase\\emulators\\cloud-firestore-emulator-v1.20.2.jar","--host","127.0.0.1","--port",8080,"--websocket_port",9150,"--project_id","studio-528831181-d10e4","--rules","C:\\Users\\shock\\firestore.rules","--single_project_mode",true,"--functions_emulator","127.0.0.1:5001"],"optionalArgs":["port","webchannel_port","host","rules","websocket_port","functions_emulator","seed_from_export","project_id","single_project_mode"],"joinArgs":false,"shell":false,"port":8080} {"metadata":{"emulator":{"name":"firestore"},"message":"Starting Firestore Emulator with command {\"binary\":\"java\",\"args\":[\"-Dgoogle.cloud_firestore.debug_log_level=FINE\",\"-Duser.language=en\",\"-jar\",\"C:\\\\Users\\\\shock\\\\.cache\\\\firebase\\\\emulators\\\\cloud-firestore-emulator-v1.20.2.jar\",\"--host\",\"127.0.0.1\",\"--port\",8080,\"--websocket_port\",9150,\"--project_id\",\"studio-528831181-d10e4\",\"--rules\",\"C:\\\\Users\\\\shock\\\\firestore.rules\",\"--single_project_mode\",true,\"--functions_emulator\",\"127.0.0.1:5001\"],\"optionalArgs\":[\"port\",\"webchannel_port\",\"host\",\"rules\",\"websocket_port\",\"functions_emulator\",\"seed_from_export\",\"project_id\",\"single_project_mode\"],\"joinArgs\":false,\"shell\":false,\"port\":8080}"}}
+[info] i  firestore: Firestore Emulator logging to firestore-debug.log {"metadata":{"emulator":{"name":"firestore"},"message":"Firestore Emulator logging to \u001b[1mfirestore-debug.log\u001b[22m"}}
+[info] +  firestore: Firestore Emulator UI websocket is running on 9150. {"metadata":{"emulator":{"name":"firestore"},"message":"Firestore Emulator UI websocket is running on 9150."}}
+[debug] [2026-02-26T04:55:22.516Z] [Extensions] Connecting Extensions emulator, this is a noop.
+[info] i  functions: Watching "C:\Users\shock\functions" for Cloud Functions... {"metadata":{"emulator":{"name":"functions"},"message":"Watching \"C:\\Users\\shock\\functions\" for Cloud Functions..."}}
+[debug] [2026-02-26T04:55:22.528Z] Validating nodejs source
+[debug] [2026-02-26T04:55:24.721Z] > [functions] package.json contents: {
+  "name": "functions",
+  "description": "Cloud Functions for Firebase",
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "24"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^13.6.0",
+    "firebase-functions": "^7.0.0"
+  },
+  "devDependencies": {
+    "firebase-functions-test": "^3.4.1"
+  },
+  "private": true
+}
+[debug] [2026-02-26T04:55:24.722Z] Building nodejs source
+[debug] [2026-02-26T04:55:24.722Z] Failed to find version of module node: reached end of search path C:\Users\shock\functions\node_modules
+[info] +  functions: Using node@24 from host. 
+[debug] [2026-02-26T04:55:24.727Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-02-26T04:55:24.742Z] Found firebase-functions binary at 'C:\Users\shock\functions\node_modules\.bin\firebase-functions'
+[info] Serving at port 8875
+
+[debug] [2026-02-26T04:55:25.478Z] Got response from /__/functions.yaml {"endpoints":{},"specVersion":"v1alpha1","requiredAPIs":[],"extensions":{}}
+[debug] [2026-02-26T04:55:29.553Z] defaultcredentials: writing to file C:\Users\shock\AppData\Roaming\firebase\pavankalyan08592_gmail_com_application_default_credentials.json
+[debug] [2026-02-26T04:55:29.555Z] Setting GAC to C:\Users\shock\AppData\Roaming\firebase\pavankalyan08592_gmail_com_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to C:\\Users\\shock\\AppData\\Roaming\\firebase\\pavankalyan08592_gmail_com_application_default_credentials.json"}}
+[info] +  functions: Loaded functions definitions from source: . {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: ."}}
+[debug] [2026-02-26T04:55:29.562Z] Could not find VSCode notification endpoint: FetchError: request to http://localhost:40001/vscode/notify failed, reason: . If you are not running the Firebase Data Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+│ i  View Emulator UI at http://127.0.0.1:4000/               │
+└─────────────────────────────────────────────────────────────┘
+
+┌────────────┬────────────────┬──────────────────────────────────┐
+│ Emulator   │ Host:Port      │ View in Emulator UI              │
+├────────────┼────────────────┼──────────────────────────────────┤
+│ Functions  │ 127.0.0.1:5001 │ http://127.0.0.1:4000/functions  │
+├────────────┼────────────────┼──────────────────────────────────┤
+│ Firestore  │ 127.0.0.1:8080 │ http://127.0.0.1:4000/firestore  │
+├────────────┼────────────────┼──────────────────────────────────┤
+│ Extensions │ 127.0.0.1:5001 │ http://127.0.0.1:4000/extensions │
+└────────────┴────────────────┴──────────────────────────────────┘
+  Emulator Hub host: 127.0.0.1 port: 4400
+  Other reserved ports: 4500, 9150
+┌─────────────────────────┬───────────────┬─────────────────────┐
+│ Extension Instance Name │ Extension Ref │ View in Emulator UI │
+└─────────────────────────┴───────────────┴─────────────────────┘
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
+[debug] [2026-02-26T04:57:09.201Z] Functions emulator received unknown request at path /YOUR_PROJECT_ID/us-central1/helloWorld
+[debug] [2026-02-26T04:57:09.277Z] Functions emulator received unknown request at path /favicon.ico
+[debug] [2026-02-26T05:43:48.264Z] Received signal SIGINT (Ctrl-C) 1
+[info]  
+[info] i  emulators: Received SIGINT (Ctrl-C) for the first time. Starting a clean shutdown. 
+[info] i  emulators: Please wait for a clean shutdown or send the SIGINT (Ctrl-C) signal again to stop right now. 
+[debug] [2026-02-26T05:43:48.275Z] Found emulator hub locator: {"version":"15.8.0","origins":["http://127.0.0.1:4400","http://[::1]:4400"],"pid":31236}
+[debug] [2026-02-26T05:43:48.277Z] Delete emulator hub locator file: C:\Users\shock\AppData\Local\Temp\hub-studio-528831181-d10e4.json
+[info] i  emulators: Shutting down emulators. {"metadata":{"emulator":{"name":"hub"},"message":"Shutting down emulators."}}
+[info] i  ui: Stopping Emulator UI {"metadata":{"emulator":{"name":"ui"},"message":"Stopping Emulator UI"}}
+[info] i  extensions: Stopping Extensions Emulator {"metadata":{"emulator":{"name":"extensions"},"message":"Stopping Extensions Emulator"}}
+[debug] [2026-02-26T05:43:48.287Z] [Extensions] Stopping Extensions emulator, this is a noop.
+[info] i  functions: Stopping Functions Emulator {"metadata":{"emulator":{"name":"functions"},"message":"Stopping Functions Emulator"}}
+[info] i  firestore: Stopping Firestore Emulator {"metadata":{"emulator":{"name":"firestore"},"message":"Stopping Firestore Emulator"}}
+[warn] !  Firestore Emulator has exited upon receiving signal: SIGINT 
+[info] i  eventarc: Stopping Eventarc Emulator {"metadata":{"emulator":{"name":"eventarc"},"message":"Stopping Eventarc Emulator"}}
+[info] i  tasks: Stopping Cloud Tasks Emulator {"metadata":{"emulator":{"name":"tasks"},"message":"Stopping Cloud Tasks Emulator"}}
+[info] i  hub: Stopping emulator hub {"metadata":{"emulator":{"name":"hub"},"message":"Stopping emulator hub"}}
+[info] i  logging: Stopping Logging Emulator {"metadata":{"emulator":{"name":"logging"},"message":"Stopping Logging Emulator"}}
+[debug] [2026-02-26T05:43:48.329Z] Could not find VSCode notification endpoint: FetchError: request to http://localhost:40001/vscode/notify failed, reason: . If you are not running the Firebase Data Connect VSCode extension, this is expected and not an issue.
+[debug] [2026-02-26T05:43:50.685Z] Received signal SIGINT (Ctrl-C) 2
+[info]  
+[debug] [2026-02-26T05:43:50.685Z] Skipping clean onExit() and cleanShutdown()
+[warn] !  emulators: Received SIGINT (Ctrl-C) 2 times. You have forced the Emulator Suite to exit without waiting for 0 subprocess to finish. These processes may still be running on your machine:  
+[info] 
+┌──────────┬───────────┬─────┐
+│ Emulator │ Host:Port │ PID │
+└──────────┴───────────┴─────┘
+
+To force them to exit run:
+
+[info] TASKKILL  /T
+
+[debug] [2026-02-26T05:43:52.015Z] Received signal SIGINT (Ctrl-C) 3
+[info]  
+[debug] [2026-02-26T05:43:52.016Z] Skipping clean onExit() and cleanShutdown()
+[warn] !  emulators: Received SIGINT (Ctrl-C) 3 times. You have forced the Emulator Suite to exit without waiting for 0 subprocess to finish. These processes may still be running on your machine:  
+[info] 
+┌──────────┬───────────┬─────┐
+│ Emulator │ Host:Port │ PID │
+└──────────┴───────────┴─────┘
+
+To force them to exit run:
+
+[info] TASKKILL  /T
+
+[debug] [2026-02-26T05:43:52.602Z] Received signal SIGINT (Ctrl-C) 4
+[info]  
+[debug] [2026-02-26T05:43:52.603Z] Skipping clean onExit() and cleanShutdown()
+[warn] !  emulators: Received SIGINT (Ctrl-C) 4 times. You have forced the Emulator Suite to exit without waiting for 0 subprocess to finish. These processes may still be running on your machine:  
+[info] 
+┌──────────┬───────────┬─────┐
+│ Emulator │ Host:Port │ PID │
+└──────────┴───────────┴─────┘
+
+To force them to exit run:
+
+[info] TASKKILL  /T
+
+[debug] [2026-02-26T05:43:52.957Z] Received signal SIGINT (Ctrl-C) 5
+[info]  
+[debug] [2026-02-26T05:43:52.958Z] Skipping clean onExit() and cleanShutdown()
+[warn] !  emulators: Received SIGINT (Ctrl-C) 5 times. You have forced the Emulator Suite to exit without waiting for 0 subprocess to finish. These processes may still be running on your machine:  
+[info] 
+┌──────────┬───────────┬─────┐
+│ Emulator │ Host:Port │ PID │
+└──────────┴───────────┴─────┘
+
+To force them to exit run:
+
+[info] TASKKILL  /T
+
+[debug] [2026-02-26T05:43:53.157Z] Received signal SIGINT (Ctrl-C) 6
+[info]  
+[debug] [2026-02-26T05:43:53.157Z] Skipping clean onExit() and cleanShutdown()
+[warn] !  emulators: Received SIGINT (Ctrl-C) 6 times. You have forced the Emulator Suite to exit without waiting for 0 subprocess to finish. These processes may still be running on your machine:  
+[info] 
+┌──────────┬───────────┬─────┐
+│ Emulator │ Host:Port │ PID │
+└──────────┴───────────┴─────┘
+
+To force them to exit run:
+
+[info] TASKKILL  /T
+
+[debug] [2026-02-26T05:43:53.347Z] Received signal SIGINT (Ctrl-C) 7
+[info]  
+[debug] [2026-02-26T05:43:53.348Z] Skipping clean onExit() and cleanShutdown()
+[warn] !  emulators: Received SIGINT (Ctrl-C) 7 times. You have forced the Emulator Suite to exit without waiting for 0 subprocess to finish. These processes may still be running on your machine:  
+[info] 
+┌──────────┬───────────┬─────┐
+│ Emulator │ Host:Port │ PID │
+└──────────┴───────────┴─────┘
+
+To force them to exit run:
+
+[info] TASKKILL  /T
+
+[debug] [2026-02-26T05:43:54.347Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\shock\AppData\Roaming\npm\node_modules\firebase-tools\lib\utils.js:308:49)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+[error] 
+[error] Error: An unexpected error has occurred.
